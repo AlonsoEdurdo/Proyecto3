@@ -1,0 +1,13 @@
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\bin\Debug\netcoreapp3.1\Actividad2U2.exe
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\bin\Debug\netcoreapp3.1\Actividad2U2.deps.json
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\bin\Debug\netcoreapp3.1\Actividad2U2.runtimeconfig.json
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\bin\Debug\netcoreapp3.1\Actividad2U2.runtimeconfig.dev.json
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\bin\Debug\netcoreapp3.1\Actividad2U2.dll
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\bin\Debug\netcoreapp3.1\Actividad2U2.pdb
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.csproj.AssemblyReference.cache
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.AssemblyInfoInputs.cache
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.AssemblyInfo.cs
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.csproj.CoreCompileInputs.cache
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.dll
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.pdb
+C:\Users\imm00\source\repos\Actividad2U2\Actividad2U2\obj\Debug\netcoreapp3.1\Actividad2U2.genruntimeconfig.cache
